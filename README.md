@@ -53,5 +53,4 @@ src/
   model/plantModel.js      simplified plant physiology & growth model
   data/science.js          worlds, hotspots, challenges, facts, team credits
   worlds/                  Landing + six interactive worlds
-quick-commerce-tycoon/     archived earlier project (preserved)
 ```
